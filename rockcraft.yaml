@@ -266,7 +266,8 @@ parts:
       ln --symbolic /run "${CRAFT_PRIME}/var/run"
       ln --symbolic /run/lock "${CRAFT_PRIME}/var/lock"
 
-      install --directory --owner 584792 --group 584792 "${CRAFT_PRIME}/var/lib/postgresql" "${CRAFT_PRIME}/run/postgresql"
+      # `gnuinstall` workaround for https://chat.canonical.com/canonical/pl/dsiadhkmcfr9pndixugp9t3zto
+      gnuinstall --directory --owner 584792 --group 584792 "${CRAFT_PRIME}/var/lib/postgresql" "${CRAFT_PRIME}/run/postgresql"
 
   initdb-wrapper:
     plugin: dump
