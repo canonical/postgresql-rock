@@ -28,7 +28,7 @@ docker exec -it \
     -e PGPASSWORD=myS3cr3tp@ss \
     mypostgres psql -h 127.0.0.1 -p 5432 -U postgres -d postgres
 
-> psql (16.13 (Ubuntu 16.13-0ubuntu0.24.04.1))
+> psql (16.16 (Ubuntu 16.16-0ubuntu0.24.04.1))
 > Type "help" for help.
 >
 > postgres=#
@@ -39,7 +39,7 @@ Connect using local psql (if available):
 sudo apt install -y postgresql-client-*
 PGPASSWORD=myS3cr3tp@ss psql -h 127.0.0.1 -p 3432 -U postgres -d postgres
 
-> psql (16.13 (Ubuntu 16.13-0ubuntu0.24.04.1))
+> psql (16.16 (Ubuntu 16.16-0ubuntu0.24.04.1))
 > Type "help" for help.
 >
 > postgres=#
@@ -60,7 +60,7 @@ docker start mypostgres
 
 docker exec -it -e PGPASSWORD=myS3cr3tp@ss mypostgres psql -h 127.0.0.1 -p 5432 -U postgres -d postgres
 
-> psql (16.13 (Ubuntu 16.13-0ubuntu0.24.04.1))
+> psql (16.16 (Ubuntu 16.16-0ubuntu0.24.04.1))
 > Type "help" for help.
 >
 > postgres=#
